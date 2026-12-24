@@ -1,6 +1,6 @@
-FROM ghcr.io/graalvm/graalvm-community:25.0.2 AS build
+FROM ghcr.io/graalvm/graalvm-community:25i6 AS build
 
-ARG MAVEN_VERSION=3.9.16
+ARG MAVEN_VERSION=3.10.3
 ARG MAVEN_BINARY=https://downloads01-he-fi.apache.org/maven/maven-3/${MAVEN_VERSION}/binaries/apache-maven-${MAVEN_VERSION}-bin.tar.gz
 
 RUN mkdir -p /usr/share/maven /usr/share/maven/ref
